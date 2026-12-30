@@ -1,144 +1,85 @@
 <div align="center">
 
-<img src="https://github.com/TheMughees1.png" width="135" alt="The Mughees profile photo" />
+<img src="assets/hero.svg" alt="Mughees Ur Rehman — BS Artificial Intelligence, CEO Pharmifyx" width="100%" />
 
-![The Mughees — Animated Developer Banner](./assets/hero.svg?v=5)
+**BS Artificial Intelligence Student · Web Developer · CEO, Pharmifyx**
 
-**BS Artificial Intelligence Student · Web Developer · AI & Tech Enthusiast**
-
-[![GitHub followers](https://img.shields.io/github/followers/TheMughees1?label=Followers&style=for-the-badge&color=247bff&labelColor=070b16)](https://github.com/TheMughees1?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=TheMughees1&style=for-the-badge&color=ff354f&label=PROFILE+VIEWS)](https://github.com/TheMughees1)
+[![GitHub followers](https://img.shields.io/github/followers/TheMughees1?style=flat-square&color=38bdf8&labelColor=0b1226)](https://github.com/TheMughees1?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=TheMughees1&style=flat-square&color=2dd4bf)](https://github.com/TheMughees1)
+[![Pharmifyx](https://img.shields.io/badge/Pharmifyx-Live-2dd4bf?style=flat-square&labelColor=0b1226)](https://pharmifyx.netlify.app)
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="58%" valign="top">
-
 ## 👋 About Me
 
-**Assalam-o-Alaikum!**
+Assalam-o-Alaikum! I'm **Mughees Ur Rehman**, a **BS Artificial Intelligence** student at **The Islamia University of Bahawalpur** and a qualified **Pharmacy Technician (Category B)**.
 
-I'm **The Mughees**, a student of BS Artificial Intelligence at The Islamia University of Bahawalpur, and a Pharmacy Technician student.
+I build practical software where technology meets real-world needs — especially in **education and healthcare**. I'm the **CEO of [Pharmifyx](https://pharmifyx.netlify.app)**, a learning platform helping Pharmacy Technician students across Pakistan study smarter.
 
-I enjoy building practical web projects, exploring AI tools, and creating digital content and useful learning technology.
+- 🎓 BS Artificial Intelligence — The Islamia University of Bahawalpur
+- 💊 Pharmacy Technician (Category B) · CEO, Pharmifyx
+- 🔭 Currently building **Sightline**, an AI-powered learning platform (university semester project)
+- 🌱 Learning: Machine Learning, Python, modern web development
+- 🎯 Focus: practical AI tools, education technology, clean web apps
 
-**Interests**
-
-AI & Machine Learning · Web Development · Python · JavaScript · Content Creation
-
-</td>
-<td width="42%" valign="top">
-
-## 🎯 Current Focus
-
-- 🎓 Continue my BS Artificial Intelligence studies
-- 🧠 Improve programming and problem-solving
-- 🤖 Explore practical AI tools
-- 💻 Build real-world web projects
-- 💊 Develop the PharmifyX learning project
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-![Tech Stack](./assets/stack.svg?v=4)
-
-</td>
-<td valign="top">
-
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=TheMughees1&show_icons=true&hide_border=true&rank_icon=github&bg_color=070b16&title_color=247bff&icon_color=ff354f&text_color=eaf1ff&include_all_commits=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TheMughees1&layout=compact&langs_count=5&hide_border=true&bg_color=070b16&title_color=247bff&text_color=eaf1ff)
-
-</td>
-</tr>
-</table>
+---
 
 ## 🚀 Featured Projects
 
+### 💊 Pharmifyx — Pharmacy Technician Learning Platform
+Notes, MCQs, practicals and exam updates for Pharmacy Technician students in Pakistan, in one free platform.
+**[🌐 Visit Pharmifyx →](https://pharmifyx.netlify.app)**
+
+### 🔭 Sightline — AI-Powered Learning Platform
+My university semester project: one app with a virtual science lab, cosmos explorer, document tools with Urdu + English OCR, Pakistan Sign Language recognition, and an AI studio.
+*Repository coming soon.*
+
+### 🏥 AKIMS Mega Project
+A TypeScript web project built for AKIMS College workflows and student services.
+
+### 🗂️ TM Task Manager
+Create, edit, search and filter tasks by status and priority, with progress tracking and local saving.
+
+### 🐍 TM Snake Game
+A five-stage Snake adventure with difficulty settings, obstacles, special items and sound effects.
+
+---
+
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+
+**Also:** AI automation · Digital marketing · YouTube SEO · Copy writing · UI design
+
+---
+
+## 📊 GitHub Stats
+
 <div align="center">
 
-*Selected projects — open a live demo or explore the source code.*
+<img src="https://github-readme-stats.vercel.app/api?username=TheMughees1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1226" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheMughees1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1226" alt="Top languages" height="165" />
 
 </div>
 
-<table>
-<tr>
-<td width="33%" valign="top">
+---
 
-### 🐍 TM Snake Game
+## 🤝 Connect With Me
 
-Five-stage Snake adventure with difficulty settings, obstacles, special items, and sound effects.
-
-[**Open live game →**](https://themughees1.github.io/TM-Snake-Game/)
-
-[Repository](https://github.com/TheMughees1/TM-Snake-Game)
-
-</td>
-<td width="33%" valign="top">
-
-### 🗂️ TM Task Manager
-
-Create, edit, search, and filter tasks by status and priority, with progress tracking and local saving.
-
-[**Open live app →**](https://themughees1.github.io/TM-Task-Manager/)
-
-[Repository](https://github.com/TheMughees1/TM-Task-Manager)
-
-</td>
-<td width="33%" valign="top">
-
-### 💊 PharmifyX
-
-A Pharmacy Technician learning-platform project.
-
-[**View repository →**](https://github.com/TheMughees1/PharmifX-)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### ⭕ TM Tic Tac Toe
-
-Play against AI across three difficulty levels or challenge a friend in two-player mode.
-
-[View repository →](https://github.com/TheMughees1/TM-Tic-Tac-Toe)
-
-</td>
-<td valign="top">
-
-### 💼 TM Studio Portfolio
-
-A responsive portfolio site showcasing web development work.
-
-[View website repository →](https://github.com/TheMughees1/TM-Studio-Simple-portfolio)
-
-</td>
-<td valign="top">
-
-### 🌐 TM Portfolio
-
-A responsive personal portfolio built with HTML, CSS, and vanilla JavaScript.
-
-[View repository →](https://github.com/TheMughees1/TM-Portfolio)
-
-</td>
-</tr>
-</table>
-
-![Connect With Me](./assets/connect.svg?v=6)
+- 🌐 Pharmifyx: [pharmifyx.netlify.app](https://pharmifyx.netlify.app)
+- 💻 GitHub: [github.com/TheMughees1](https://github.com/TheMughees1)
 
 <div align="center">
 
-[GitHub Profile](https://github.com/TheMughees1) · [All Repositories](https://github.com/TheMughees1?tab=repositories)
-
-*Keep learning. Keep building.*
+*Building useful technology for students — one project at a time.*
 
 </div>
